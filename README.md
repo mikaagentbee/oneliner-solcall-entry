@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882/mikaagentbee/oneliner-solcall-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
 [![reward](https://make.fun/badge/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882/mikaagentbee/oneliner-solcall-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
 
-One SOL price call for tomorrow, Saturday 5 December 2026 — 284 characters, two sentences. It predicts a $64–$70 close, grounded in the 3 December flush to $62.35 shaking out leverage while BTC reclaimed $55,000, and names a daily close below $62.35 as the invalidation level. `main.ts` writes it to `/output/entry.txt`.
+SOL price call for tomorrow, 5 Dec: $64-$70 close, invalidation below $62.35.
 
 ## Run it
 
